@@ -1,6 +1,7 @@
 # Привет! Я Андрей (WerdnaKo) 👋
 
-**Junior Developer (Python / JavaScript / Web Games)** · Москва  
+**Стажёр / Junior Developer (Python · JavaScript · Web Games)** · Москва  
+🎓 МТУСИ, ПМИ (1 курс) · Выпускник Яндекс Лицея (Промышленное программирование) · Олимпиадная школа Яндекса  
 Делаю кроссплатформенные веб-игры без тяжёлых фреймворков, десктопные CV-приложения, парсеры и аналитические инструменты в реальном времени.
 
 ---
@@ -27,5 +28,6 @@
 ---
 
 ### 📫 Контакты
+- **Telegram:** [@Werdnako](https://t.me/Werdnako)
 - **Email:** `andrew.kopanov@gmail.com`
 - **GitHub:** [github.com/WerdnaKo](https://github.com/WerdnaKo)
